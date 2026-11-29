@@ -37,6 +37,8 @@ function App() {
     "boss",
     "final boss"
   ]
+
+  //incremantion Level
   function IncreaseClasses() {
     if (level == 10) {
       console.log("absolute boss")
