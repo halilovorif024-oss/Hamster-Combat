@@ -153,7 +153,7 @@ function App() {
       <div className="group bg-primary w-112.5 rounded-full border-8 border-primary-content mx-auto my-10 transition-transform duration-300 active:scale-90">
         <button onClick={IncrementCoin} className="w-full">
           <img
-            src="https://pngimg.com/uploads/hamster/hamster_PNG14.png"
+            src="https://images.cryptorank.io/coins/hamster_kombat1727340368581.png"
             alt=""
             className="w-full"
           />
